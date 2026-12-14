@@ -235,7 +235,7 @@ Place `hour.csv` (or the original `Bike-Sharing-Dataset.zip`) next to the script
 <p align="center">
   <img src="shakib.png" width="150" alt="Md. Shakib Hossan" /><br/>
   <b>Md. Shakib Hossan</b><br/>
-  <img src="https://img.shields.io/badge/CSE303 Course EWU-FF1E27?style=flat-square" alt="ID" /><br/>
+  <img src="https://img.shields.io/badge/ID-2024--3--60--676-FF1E27?style=flat-square" alt="ID" /><br/>
   <sub>Team Member</sub>
 </p>
 
