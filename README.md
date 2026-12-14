@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=Bike%20Rental%20Demand%20Prediction&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Using%20Interpretable%20Multiple%20Linear%20Regression&descSize=22&descAlignY=58" alt="Bike Rental Demand Prediction" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=280&section=header&text=Bike%20Rental%20Demand%20Prediction&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Using%20Interpretable%20Multiple%20Linear%20Regression&descSize=22&descAlignY=58" alt="Bike Rental Demand Prediction" />
 </p>
 
 <p align="center">
@@ -44,6 +44,14 @@
 
 <br/>
 
+## Quick Start
+```bash
+git clone https://github.com/shakibdev2-source/bike-rental-demand-prediction.git
+cd bike-rental-demand-prediction
+pip install pandas numpy scikit-learn statsmodels seaborn matplotlib scipy ucimlrepo
+python "Shakib Bike Rental Demand Prediction/bike_rental_prediction.py"
+```
+
 ## Overview
 Bike-sharing systems depend on accurate demand forecasts to balance bicycle availability, plan maintenance, and manage operations. Ensemble models often forecast well, but **Multiple Linear Regression** provides interpretable coefficients that quantify how temperature, humidity, weather conditions, working days, and time of day shape rental demand.
 
@@ -65,14 +73,14 @@ Bike-sharing systems depend on accurate demand forecasts to balance bicycle avai
   </tr>
 </table>
 
----
+<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=4&section=header" alt="divider" />
 
 ## Problem & Novelty
 The task is to predict the hourly demand for rental bicycles using weather conditions, seasonal information, and calendar-related variables. The novelty lies in investigating the **combined effects of temperature, humidity, weather conditions, and working days** on rental demand, with an emphasis on interpretable coefficients and seasonal patterns.
 
 > **Regression type:** Multiple Linear Regression. The target (total bike rentals, `cnt`) is continuous and is predicted from multiple numerical and categorical predictors.
 
----
+<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=4&section=header" alt="divider" />
 
 ## Dataset
 | Item | Details |
@@ -89,7 +97,7 @@ The task is to predict the hourly demand for rental bicycles using weather condi
 > [!NOTE]
 > **Citation and acknowledgment:** The dataset contains aggregated rental statistics and requires no personal identification. Please acknowledge the original contributors (Fanaee-T and Gama) and the UCI repository when using this data.
 
----
+<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=4&section=header" alt="divider" />
 
 ## Methodology
 
@@ -146,7 +154,7 @@ flowchart LR
 - Residual distribution analysis (residuals vs. fitted, histogram, Q-Q plot)
 </details>
 
----
+<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=4&section=header" alt="divider" />
 
 ## Results
 
@@ -204,7 +212,7 @@ flowchart LR
 > [!NOTE]
 > Detailed tables are also saved in `results/` (`test_results.csv`, `cv_results.csv`, `coefficients.csv`, `results_tables.md`). Values may differ slightly across library versions.
 
----
+<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=4&section=header" alt="divider" />
 
 ## Visual Gallery
 <table>
@@ -226,7 +234,7 @@ flowchart LR
   </tr>
 </table>
 
----
+<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=4&section=header" alt="divider" />
 
 ## Limitations & Ethics
 > [!WARNING]
@@ -237,7 +245,7 @@ flowchart LR
 
 **Reproducibility:** The original UCI dataset is cited, and the Python source code, preprocessing procedures, model configurations, and experimental results are shared in this repository.
 
----
+<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=4&section=header" alt="divider" />
 
 ## Repository Structure
 ```text
@@ -263,16 +271,29 @@ flowchart LR
 └── README.md
 ```
 
----
+<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=4&section=header" alt="divider" />
 
 ## How to Run
+
+**Step 1. Install dependencies**
 ```bash
 pip install pandas numpy scikit-learn statsmodels seaborn matplotlib scipy ucimlrepo
+```
+
+**Step 2. Add the dataset**
+
+Place `hour.csv` (or the original `Bike-Sharing-Dataset.zip`) next to the script. If neither is found, the script downloads the dataset from UCI automatically.
+
+**Step 3. Run the analysis**
+```bash
 python "Shakib Bike Rental Demand Prediction/bike_rental_prediction.py"
 ```
-Place `hour.csv` (or the original `Bike-Sharing-Dataset.zip`) next to the script. If neither is found, the script tries to download the dataset from UCI automatically. All tables and figures are saved in the `results/` folder.
 
----
+**Step 4. Collect the outputs**
+
+All tables (`.csv`, `.md`) and figures (`.png`) are written to the `results/` folder.
+
+<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=4&section=header" alt="divider" />
 
 ## Paper Outline
 `Abstract` → `Introduction` → `Related Work` → `Dataset Description` → `Preprocessing & Feature Engineering` → `Regression Model and Methodology` → `Experiments and Evaluation` → `Results and Baseline Comparisons` → `Discussion` → `Conclusion` → `References`
@@ -282,7 +303,7 @@ Place `hour.csv` (or the original `Bike-Sharing-Dataset.zip`) next to the script
 | **Target venues** | IEEE Intelligent Transportation Systems Conference (ITSC) · IEEE International Conference on Big Data |
 | **Keywords** | `Bike-sharing demand` · `Multiple linear regression` · `Demand forecasting` · `Weather effects` |
 
----
+<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=4&section=header" alt="divider" />
 
 ## Citation
 If you use this work or dataset, please cite the original dataset paper:
@@ -299,7 +320,7 @@ If you use this work or dataset, please cite the original dataset paper:
 }
 ```
 
----
+<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=4&section=header" alt="divider" />
 
 ## Project Contributors
 
@@ -307,7 +328,7 @@ If you use this work or dataset, please cite the original dataset paper:
   <img src="shakib.png" width="150" alt="Md. Shakib Hossan" /><br/>
   <b>Md. Shakib Hossan</b><br/>
   <img src="https://img.shields.io/badge/CSE303 EAST WEST UNIVERSITY-FF1E27?style=flat-square" alt="ID" /><br/>
-
+  <sub>Team Member</sub>
 </p>
 
 <br/>
